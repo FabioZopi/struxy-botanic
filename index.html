@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>Struxy Botanic — Essências e Perfumes</title>
+  
+  <meta name="description" content="Essências e perfumes: linha tradicional e linha exclusiva, feitos sob medida para você.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/favicon.ico">
+</head>
+
+
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#topo"><img src="img/logo.png">Struxy Botanic</a>
+      <nav>
+        <a class="hide-m ativo" href="index.html" aria-current="page">Início</a>
+        <a class="hide-m" href="#linhas">Nossas linhas</a>
+        <a class="hide-m" href="#como">Como funciona</a>
+        <a href="#pedido">Fazer pedido</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="historia.html">Nossa história</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Um perfume que tem a sua assinatura.</h1>
+          <p>Essências e perfumes da linha tradicional, e criações exclusivas feitas sob medida. Você conta o que imagina, e a gente produz.</p>
+          <a class="btn" href="#pedido">Pedir meu perfume</a>
+          <a class="btn ghost" href="#linhas">Conhecer as linhas</a>
+        </div>
+        <aside class="piramide" aria-label="Pirâmide olfativa">
+          <h2>Como um perfume é construído</h2>
+          <div class="nivel"><b>Notas de topo</b><span>A primeira impressão: cítricas, frescas, leves</span></div>
+          <div class="nivel"><b>Notas de coração</b><span>O corpo da fragrância: florais, frutadas, especiadas</span></div>
+          <div class="nivel"><b>Notas de fundo</b><span>O que fica na pele: amadeiradas, âmbar, baunilha</span></div>
+        </aside>
+      </div>
+    </div>
+
+    <section class="lines" id="linhas">
+      <div class="wrap">
+        <h2 class="title">Duas linhas, um mesmo cuidado</h2>
+        <p class="lead">Escolha a fragrância que já é sucesso ou crie a sua do zero.</p>
+        <div class="cols">
+          <article class="card">
+            <h3>Linha tradicional</h3>
+            <p>Fragrâncias consagradas, de aroma familiar e fixação confiável. Ideais para o dia a dia e para presentear.</p>
+            <ul>
+              <li>Perfumes e essências prontos</li>
+              <li>Vários tamanhos de frasco</li>
+              <li>Entrega rápida</li>
+            </ul>
+          </article>
+          <article class="card alt">
+            <h3>Linha exclusiva</h3>
+            <p>Produtos únicos, criados conforme o seu gosto: notas, intensidade e frasco escolhidos por você.</p>
+            <ul>
+              <li>Composição feita sob medida</li>
+              <li>Produção em pequenas quantidades</li>
+              <li>Personalização para eventos e lembranças</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como">
+      <div class="wrap">
+        <h2 class="title">Como funciona</h2>
+        <p class="lead">Do seu pedido ao frasco na sua mão, em três passos.</p>
+        <ol class="steps">
+          <li><b>Você preenche o formulário</b>Conta o que procura: tipo de produto, aromas e ocasião.</li>
+          <li><b>Entramos em contato</b>Conversamos pelo WhatsApp ou e-mail para alinhar detalhes e valores.</li>
+          <li><b>Produzimos para você</b>Sua fragrância é preparada e entregue conforme combinado.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="order" id="pedido">
+      <div class="wrap">
+        <h2 class="title">Conte o que você deseja</h2>
+        <p class="lead">Quanto mais detalhes, mais próximo do seu gosto fica o resultado. Entraremos em contato para confirmar tudo.</p>
+
+        <form id="f" novalidate>
+          <div>
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" aria-describedby="e-nome" autocomplete="name" required>
+            <div class="err" id="e-nome"></div>
+          </div>
+          <div>
+            <label for="tel">WhatsApp</label>
+            <input type="tel" id="tel" inputmode="tel" maxlength="15" aria-describedby="e-tel" autocomplete="tel" placeholder="(17) 90000-0000" required>
+            <div class="err" id="e-tel"></div>
+          </div>
+          <div>
+            <label for="email">E-mail <span class="opc">(opcional)</span></label>
+            <input type="email" id="email" aria-describedby="e-email" autocomplete="email">
+            <div class="err" id="e-email"></div>
+          </div>
+          <div>
+            <label for="linha">Qual linha te interessa?</label>
+            <select id="linha">
+              <option>Linha exclusiva (sob medida)</option>
+              <option>Linha tradicional</option>
+              <option>Ainda não sei</option>
+            </select>
+          </div>
+          <div>
+            <label for="produto">Tipo de produto</label>
+            <select id="produto">
+              <option>Perfume</option>
+              <option>Essência</option>
+              <option>Body splash</option>
+              <option>Aromatizador de ambiente</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div>
+            <label for="qtd">Quantidade e tamanho</label>
+            <input type="text" id="qtd" placeholder="Ex.: 2 frascos de 100 ml" aria-describedby="e-qtd">
+            <div class="err" id="e-qtd"></div>
+          </div>
+          <fieldset class="full">
+            <legend>Aromas que você gosta</legend>
+            <div class="chips">
+              <label><input type="checkbox" name="aroma" value="Floral"><span>Floral</span></label>
+              <label><input type="checkbox" name="aroma" value="Cítrico"><span>Cítrico</span></label>
+              <label><input type="checkbox" name="aroma" value="Amadeirado"><span>Amadeirado</span></label>
+              <label><input type="checkbox" name="aroma" value="Doce / baunilha"><span>Doce / baunilha</span></label>
+              <label><input type="checkbox" name="aroma" value="Frutal"><span>Frutal</span></label>
+              <label><input type="checkbox" name="aroma" value="Oriental / especiado"><span>Oriental / especiado</span></label>
+              <label><input type="checkbox" name="aroma" value="Fresco / aquático"><span>Fresco / aquático</span></label>
+            </div>
+          <div class="err" id="e-aroma"></div>
+          </fieldset>
+          <div>
+            <label for="intens">Intensidade</label>
+            <select id="intens">
+              <option>Suave</option>
+              <option selected>Moderada</option>
+              <option>Marcante</option>
+            </select>
+          </div>
+          <div>
+            <label for="ocasiao">Para qual ocasião?</label>
+            <input type="text" id="ocasiao" placeholder="Dia a dia, casamento, presente..." aria-describedby="e-ocasiao">
+            <div class="err" id="e-ocasiao"></div>
+          </div>
+          <div class="full">
+            <label for="obs">Conte mais sobre o que você imagina</label>
+            <textarea id="obs" aria-describedby="e-obs" placeholder="Algum perfume de referência, aroma que não gosta, alergias, prazo desejado..."></textarea>
+            <div class="err" id="e-obs"></div>
+          </div>
+          <div class="full">
+            <button class="btn" type="submit">Enviar meu pedido</button>
+            <p class="hint">Ao enviar, abriremos o WhatsApp com seu pedido já preenchido.</p>
+          </div>
+          <div class="ok" id="ok" role="status">Pedido pronto! Confirme o envio na janela do WhatsApp que abriu.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" role="alert"></div>
+
+  <!--Rodapé do site-->
+  <footer>
+    <div class="wrap">© <span id="ano"></span> Struxy Botanic · Essências e perfumes. Todos os direitos reservados.</div>
+  </footer>
+
+  <!--Chama o script.js-->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
