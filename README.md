@@ -80,7 +80,7 @@ O projeto possibilitou a aplicação prática dos conhecimentos adquiridos duran
 
 Os documentos abaixo complementam o projeto de extensão, apresentando o planejamento financeiro e os resultados do desenvolvimento.
 
-- [Planilha de custos e proposta comercial](documentacao/Struxy_Botanic_Entrega.xlsm)
+- [Planilha de custos e proposta comercial](documentacao/PLANILHA%20DE%20CUSTOS%20E%20PROPOSTA%20COMERCIAL.xlsm)
 - [Apresentação do projeto — PowerPoint](documentacao/Apresenta%C3%A7%C3%A3o.pptx)
 
 ## 🖥️ Código-fonte
