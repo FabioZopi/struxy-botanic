@@ -422,7 +422,7 @@ footer{padding:36px 0;font-size:.9rem;text-align:center;color:#5d4a62}
 .lines2{
   background:
     linear-gradient(90deg, rgba(242,238,243,.96) 0%, rgba(242,238,243,.85) 50%, rgba(242,238,243,.4) 100%),
-    url("../img/Prancheta 1.png") center / cover no-repeat;
+    url("../img/prancheta 1-1.png") center / cover no-repeat;
   background-color:var(--mist);   /* cor de reserva caso a imagem n�o carregue */
 }
 

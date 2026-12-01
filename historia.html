@@ -1,96 +1,155 @@
+<!-- Declara que o documento usa o padrão HTML5. -->
 <!DOCTYPE html>
+<!-- Elemento raiz; lang informa que o idioma principal é português do Brasil. -->
 <html lang="pt-BR">
 
+<!-- head reúne metadados e recursos externos usados pela página. -->
 <head>
+  <!-- Define UTF-8 para representar corretamente acentos e caracteres especiais. -->
   <meta charset="UTF-8">
+  <!-- Ajusta a largura da página a dispositivos móveis e desktop. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
- 
+  <!-- Título exibido na aba e usado em compartilhamentos. -->
   <title>Struxy Botanic — Nossa história</title>
- 
+  <!-- Resumo do conteúdo institucional usado em buscas e prévias. -->
   <meta name="description" content="Conheça a história da Struxy Botanic: como nasceu, o que acreditamos e como criamos cada fragrância.">
- 
+  <!-- Pré-conexão ao Google Fonts. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Pré-conexão ao servidor dos arquivos das fontes. -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Importa as duas famílias tipográficas usadas pelo projeto. -->
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
- 
+  <!-- Carrega a folha de estilos compartilhada por todas as páginas. -->
   <link rel="stylesheet" href="css/style.css">
+  <!-- Define o ícone da aba do navegador. -->
   <link rel="icon" href="img/favicon.ico">
+<!-- Fecha head. -->
 </head>
 
+<!-- body contém o conteúdo visível da página. -->
 <body>
-
+  <!-- header guarda a marca e o menu superior. -->
   <header>
+    <!-- wrap centraliza o cabeçalho. -->
     <div class="wrap">
+      <!-- Logo leva à página inicial. -->
       <a class="logo" href="index.html"><img src="img/logo.png">Struxy Botanic</a>
+      <!-- nav reúne os destinos principais do site. -->
       <nav>
+        <!-- Link para o início da página inicial. -->
         <a class="hide-m" href="index.html">Início</a>
+        <!-- Link com âncora para a seção das linhas na página inicial. -->
         <a class="hide-m" href="index.html#linhas">Nossas linhas</a>
+        <!-- Link com âncora para Como funciona na página inicial. -->
         <a class="hide-m" href="index.html#como">Como funciona</a>
+        <!-- Link com âncora para o formulário de pedido. -->
         <a href="index.html#pedido">Fazer pedido</a>
+        <!-- Link para o catálogo. -->
         <a href="catalogo.html">Catálogo</a>
+        <!-- ativo identifica esta página como aberta no momento. -->
         <a class="ativo" href="historia.html">Nossa história</a>
+      <!-- Fecha nav. -->
       </nav>
+    <!-- Fecha wrap. -->
     </div>
+  <!-- Fecha header. -->
   </header>
 
+  <!-- main contém todo o conteúdo institucional principal. -->
   <main>
-
+    <!-- hist-top é a faixa superior com título e introdução da história. -->
     <div class="hist-top">
       <div class="wrap">
+        <!-- h1 apresenta o título principal da página. -->
         <h1>Uma paixão que virou fragrância.</h1>
+        <!-- p apresenta o objetivo desta página em uma frase. -->
         <p>Conheça como a Struxy Botanic nasceu e o que move cada frasco que sai daqui.</p>
+      <!-- Fecha wrap. -->
       </div>
+    <!-- Fecha hist-top. -->
     </div>
 
+    <!-- Primeiro section apresenta o texto institucional completo. -->
     <section>
       <div class="wrap">
+        <!-- texto define largura, tipografia e espaçamento dos parágrafos. -->
         <div class="texto">
+          <!-- Cada p representa um parágrafo distinto da história da marca. -->
           <p>A STRUXY BOTANIC nasceu de uma experiência pessoal, quando o aroma de um creme trouxe uma sensação de tranquilidade em um momento difícil. Essa vivência despertou o interesse pela aromaterapia, psicoterapêutico e perfumaria botânica, transformando uma descoberta em um propósito: criar fragrâncias que despertem emoções, conforto e bem-estar.</p>
           <p>O primeiro contato com o poder dos aromas despertou o desejo de estudar e desenvolver essências, cremes e perfumes que proporcionassem experiências sensoriais únicas, conectando fragrâncias a sentimentos e memórias.</p>
           <p>Cada criação da STRUXY BOTANIC une inspiração na natureza, sensibilidade e cuidado. Valorizamos a escolha das fragrâncias, a personalização e o atendimento próximo, proporcionando uma experiência especial para cada cliente.</p>
+        <!-- Fecha texto. -->
         </div>
+      <!-- Fecha wrap. -->
       </div>
+    <!-- Fecha section da narrativa. -->
     </section>
 
+    <!-- lines2 apresenta visualmente a trajetória da marca. -->
     <section class="lines2">
       <div class="wrap">
+        <!-- title aplica o estilo do título de seção. -->
         <h2 class="title">Nossa trajetória</h2>
+        <!-- lead apresenta a frase explicativa da linha do tempo. -->
         <p class="lead">Do primeiro frasco até hoje.</p>
+        <!-- ol usa steps no CSS para mostrar três fases numeradas. -->
         <ol class="steps">
+          <!-- li contém etapa e explicação em texto corrido. -->
           <li><b>O começo</b>A STRUXY BOTANIC nasceu de uma experiência transformadora com os aromas, despertando a paixão pela perfumaria botânica e pelo bem-estar.</li>
+          <!-- Segunda etapa descreve a criação das duas linhas. -->
           <li><b>As duas linhas</b>A marca desenvolveu duas propostas: a linha tradicional e a exclusiva, oferecendo fragrâncias para diferentes preferências e experiências.</li>
+          <!-- Terceira etapa mostra o objetivo atual da marca. -->
           <li><b>Hoje</b>A STRUXY BOTANIC transforma sua paixão pelos aromas em criações que valorizam o autocuidado, as emoções e a conexão com cada cliente.</li>
+        <!-- Fecha ol. -->
         </ol>
+      <!-- Fecha wrap. -->
       </div>
+    <!-- Fecha section da trajetória. -->
     </section>
 
+    <!-- section apresenta os valores da instituição. -->
     <section>
       <div class="wrap">
         <h2 class="title">No que acreditamos</h2>
         <p class="lead">Os valores que guiam cada criação.</p>
+        <!-- valores cria uma grade de três cartões no desktop. -->
         <div class="valores">
+          <!-- Cada div representa um valor e sua explicação. -->
           <div><b>Cuidado</b>Cada pedido é preparado com atenção aos detalhes.</div>
           <div><b>Exclusividade</b>Fragrâncias que combinam com a personalidade de quem usa.</div>
           <div><b>Proximidade</b>Atendimento direto, de pessoa para pessoa.</div>
+        <!-- Fecha valores. -->
         </div>
+      <!-- Fecha wrap. -->
       </div>
+    <!-- Fecha section dos valores. -->
     </section>
 
+    <!-- order chamada combina fundo escuro, chamada de ação e dois links. -->
     <section class="order chamada">
       <div class="wrap">
         <h2 class="title">Quer uma fragrância com a sua cara?</h2>
+        <!-- btn leva ao formulário da página inicial. -->
         <a class="btn" href="index.html#pedido">Fazer meu pedido</a>
+        <!-- btn ghost leva ao catálogo com o estilo secundário. -->
         <a class="btn ghost" href="catalogo.html">Ver o catálogo</a>
+      <!-- Fecha wrap. -->
       </div>
+    <!-- Fecha section chamada. -->
     </section>
+  <!-- Fecha main. -->
   </main>
 
-  <!--Rodapé do site-->
+  <!-- footer apresenta direitos e identificação da marca. -->
   <footer>
+    <!-- span ano recebe o ano atual pelo script compartilhado. -->
     <div class="wrap">© <span id="ano"></span> Struxy Botanic · Essências e perfumes. Todos os direitos reservados.</div>
+  <!-- Fecha footer. -->
   </footer>
 
-  <!--Chama o script.js-->
+  <!-- Importa js/script.js após o conteúdo para calcular o ano do rodapé. -->
   <script src="js/script.js"></script>
+<!-- Fecha body. -->
 </body>
+<!-- Fecha html. -->
 </html>

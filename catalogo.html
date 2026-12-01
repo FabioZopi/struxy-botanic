@@ -1,123 +1,243 @@
+<!-- Declara ao navegador que este documento segue o padrão HTML5. -->
 <!DOCTYPE html>
+<!-- html é o elemento raiz; lang informa que o conteúdo principal está em português do Brasil. -->
 <html lang="pt-BR">
 
+<!-- head contém metadados, título da aba, fontes, folha de estilo e ícone; não é exibido no corpo da página. -->
 <head>
+  <!-- Define a codificação UTF-8 para aceitar acentos, como em "Âmbar" e "Laranjeira". -->
   <meta charset="UTF-8">
+  <!-- Configura a largura responsiva e faz 1 unidade CSS corresponder à largura do dispositivo. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Texto exibido na aba do navegador e usado como título em resultados/padrões de compartilhamento. -->
   <title>Struxy Botanic — Essências e Perfumes</title>
-  
+
+  <!-- Descrição resumida da página usada por buscadores e redes sociais em alguns contextos. -->
   <meta name="description" content="Catálogo de essências e perfumes: linha tradicional e linha exclusiva.">
-  
+
+  <!-- Pré-conecta antecipadamente ao servidor das fontes para reduzir o tempo de abertura da tipografia. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Pré-conecta ao servidor que entrega os arquivos reais das fontes; crossorigin permite esse acesso externo seguro. -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Importa Cormorant Garamond para títulos e Jost para textos, com pesos específicos utilizados no CSS. -->
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-  
+
+  <!-- Conecta esta página à folha de estilos css/style.css, onde ficam cores, tamanhos e organização visual. -->
   <link rel="stylesheet" href="css/style.css">
+  <!-- Define o favicon exibido na aba do navegador. -->
   <link rel="icon" href="img/favicon.ico">
+<!-- Fecha a área de metadados e recursos da página. -->
 </head>
 
+<!-- body contém todo o conteúdo visível da página. -->
 <body>
 
+  <!-- header representa o cabeçalho institucional fixado no topo da página. -->
   <header>
+    <!-- .wrap aplica o contêiner central com largura máxima e espaçamento lateral definido no CSS. -->
     <div class="wrap">
+      <!-- Logo: o link volta para a página inicial; a imagem ocupa a parte gráfica e o texto complementa o nome. -->
       <a class="logo" href="index.html"><img src="img/logo.png">Struxy Botanic</a>
+      <!-- nav agrupa os links principais de navegação do site. -->
       <nav>
+        <!-- hide-m permite que o CSS esconda este link em telas muito pequenas. -->
         <a class="hide-m" href="index.html">Início</a>
+        <!-- Link relativo com âncora: abre index.html na seção cujo id é linhas. -->
         <a class="hide-m" href="index.html#linhas">Nossas linhas</a>
+        <!-- Volta à página inicial e posiciona a tela na seção com id como. -->
         <a class="hide-m" href="index.html#como">Como funciona</a>
+        <!-- Volta à página inicial e leva diretamente ao formulário de pedido. -->
         <a href="index.html#pedido">Fazer pedido</a>
+        <!-- ativo destaca esta opção como a página atualmente aberta. -->
         <a class="ativo" href="catalogo.html">Catálogo</a>
+        <!-- Link leva à página que conta a trajetória da marca. -->
         <a href="historia.html">Nossa história</a>
+      <!-- Fecha a navegação principal. -->
       </nav>
+    <!-- Fecha o contêiner interno do cabeçalho. -->
     </div>
+  <!-- Fecha o cabeçalho. -->
   </header>
 
+  <!-- main representa o conteúdo principal e único da página. -->
   <main>
+    <!-- cat-top é a faixa superior do catálogo, estilizada pela classe correspondente no CSS. -->
     <div class="cat-top">
+      <!-- wrap centraliza o título, o texto explicativo e os filtros. -->
       <div class="wrap">
+        <!-- h1 é o título principal da página; title controla a tipografia e cat-titulo permite ajustes específicos. -->
         <h1 class="title cat-titulo">Catálogo</h1>
+        <!-- lead identifica uma apresentação curta com destaque visual definido no CSS. -->
         <p class="lead">Conheça as fragrâncias das duas linhas. Gostou de alguma? É só pedir.</p>
+        <!-- filtros agrupa os controles de filtro; role="group" indica ao leitor de tela que são controles relacionados. -->
+        <!-- aria-label informa a finalidade do grupo para tecnologias assistivas. -->
         <div class="filtros" role="group" aria-label="Filtrar por linha">
+          <!-- type=button impede que o botão envie qualquer formulário. -->
+          <!-- class=on marca o filtro ativo; data-filtro informa ao JavaScript que todos os itens devem aparecer. -->
           <button type="button" class="on" data-filtro="todos">Todos</button>
+          <!-- data-filtro identifica a categoria usada pelo script para selecionar esta linha. -->
           <button type="button" data-filtro="tradicional">Linha tradicional</button>
+          <!-- Este segundo filtro mostra somente os cards cuja categoria é exclusiva. -->
           <button type="button" data-filtro="exclusiva">Linha exclusiva</button>
+        <!-- Fecha o grupo de filtros. -->
         </div>
+      <!-- Fecha o wrap da faixa superior. -->
       </div>
+    <!-- Fecha cat-top. -->
     </div>
 
+    <!-- wrap cria a área central utilizada pela grade de perfumes. -->
     <div class="wrap">
+      <!-- grade organiza os produtos em cartões; id=grade permite que o JavaScript encontre esta lista. -->
       <div class="grade" id="grade">
+        <!-- article representa um card independente de produto. -->
+        <!-- data-cat="tradicional" define a categoria usada pelo filtro de categorias. -->
         <article class="item" data-cat="tradicional">
+          <!-- vitrine agrupa a imagem; a div limita o espaço visual reservado ao produto. -->
+          <!-- src aponta para a imagem de Âmbar; alt descreve a imagem quando ela não aparece ou é lida por um leitor de tela. -->
+          <!-- loading=lazy faz o navegador carregar a imagem apenas quando ela se aproxima da área visível. -->
           <div class="vitrine"><img src="img/catalogo/ambar.jfif" alt="Frasco do perfume Âmbar Clássico" loading="lazy"></div>
+          <!-- info reúne nome, descrição, notas e botão de pedido dentro do mesmo cartão. -->
           <div class="info">
+            <!-- etiqueta identifica visualmente a linha à qual o perfume pertence. -->
             <span class="etiqueta">Tradicional</span>
+            <!-- h3 é o título específico deste perfume dentro do catálogo. -->
             <h3>Âmbar Clássico</h3>
+            <!-- p apresenta uma descrição curta de uso e sensação. -->
             <p>Quente e envolvente, para usar no dia a dia.</p>
+            <!-- notas usa uma classe específica para destacar visualmente a composição olfativa. -->
             <p class="notas">Notas: Âmbar, baunilha, sândalo</p>
+            <!-- btn aplica o estilo de botão; href abre index.html já com produto e linha na URL. -->
+            <!-- A URL envia os dados para o formulário, onde o JavaScript os usa para preencher o pedido. -->
             <a class="btn" href="index.html?produto=Âmbar%20Clássico&linha=tradicional#pedido">Pedir este produto</a>
+          <!-- Fecha a área de informações do primeiro produto. -->
           </div>
+        <!-- Fecha o artigo do perfume Âmbar Clássico. -->
         </article>
+
+        <!-- Segundo card: pertence à categoria tradicional e será ocultado pelo filtro exclusiva. -->
         <article class="item" data-cat="tradicional">
+          <!-- vitrine contém a imagem de Flor de Laranjeira com carregamento diferido e texto alternativo. -->
           <div class="vitrine"><img src="img/catalogo/laranjeira.jfif" alt="Frasco do perfume Flor de Laranjeira" loading="lazy"></div>
+          <!-- info reúne os dados textuais e a ação de pedido deste produto. -->
           <div class="info">
+            <!-- etiqueta indica a linha tradicional no visual do card. -->
             <span class="etiqueta">Tradicional</span>
+            <!-- h3 contém o nome comercial do segundo produto. -->
             <h3>Flor de Laranjeira</h3>
+            <!-- Descrição comercial do perfil olfativo. -->
             <p>Floral suave, leve e elegante.</p>
+            <!-- notas mostra os elementos usados na composição. -->
             <p class="notas">Notas: Laranjeira, jasmim, almíscar</p>
+            <!-- O link leva ao pedido já identificado como Flor de Laranjeira da linha tradicional. -->
             <a class="btn" href="index.html?produto=Flor%20de%20Laranjeira&linha=tradicional#pedido">Pedir este produto</a>
+          <!-- Fecha info. -->
           </div>
+        <!-- Fecha o card da Flor de Laranjeira. -->
         </article>
+
+        <!-- Terceiro card tradicional. -->
         <article class="item" data-cat="tradicional">
+          <!-- Vitrine com imagem carregada sob demanda e descrição alternativa. -->
           <div class="vitrine"><img src="img/catalogo/citrico.jfif" alt="Frasco do perfume Cítrico Fresco" loading="lazy"></div>
+          <!-- Conteúdo do perfume Cítrico Fresco. -->
           <div class="info">
+            <!-- Categoria visual exibida no cartão. -->
             <span class="etiqueta">Tradicional</span>
+            <!-- Nome do produto. -->
             <h3>Cítrico Fresco</h3>
+            <!-- Texto explica uso em situações de calor e trabalho. -->
             <p>Frescor para o calor e para o trabalho.</p>
+            <!-- Lista de notas olfativas. -->
             <p class="notas">Notas: Limão siciliano, bergamota, cedro</p>
+            <!-- O parâmetro linha=tradicional selecionará essa opção no formulário da página inicial. -->
             <a class="btn" href="index.html?produto=Cítrico%20Fresco&linha=tradicional#pedido">Pedir este produto</a>
+          <!-- Fecha info. -->
           </div>
+        <!-- Fecha o card Cítrico Fresco. -->
         </article>
+
+        <!-- Primeiro perfume da linha exclusiva. -->
         <article class="item" data-cat="exclusiva">
+          <!-- Vitrine com a imagem Noite de Oud e carregamento lazy. -->
           <div class="vitrine"><img src="img/catalogo/oud.jfif" alt="Frasco do perfume Noite de Oud" loading="lazy"></div>
+          <!-- Área que contém as informações deste perfume exclusivo. -->
           <div class="info">
+            <!-- Identifica o card como integrante da linha exclusiva. -->
             <span class="etiqueta">Exclusiva</span>
+            <!-- Nome comercial do perfume. -->
             <h3>Noite de Oud</h3>
+            <!-- Descrição destaca o caráter sofisticado e as quantidades pequenas. -->
             <p>Marcante e sofisticado, em pequenas quantidades.</p>
+            <!-- Notas principais da fragrância. -->
             <p class="notas">Notas: Oud, especiarias, couro</p>
+            <!-- Envia produto e linha exclusiva como parâmetros ao abrir o formulário. -->
             <a class="btn" href="index.html?produto=Noite%20de%20Oud&linha=exclusiva#pedido">Pedir este produto</a>
+          <!-- Fecha info. -->
           </div>
+        <!-- Fecha o card Noite de Oud. -->
         </article>
+
+        <!-- Segundo perfume exclusivo. -->
         <article class="item" data-cat="exclusiva">
+          <!-- Vitrine com imagem do Jardim Secreto e descrição alternativa. -->
           <div class="vitrine"><img src="img/catalogo/secreto.jfif" alt="Frasco do perfume Jardim Secreto" loading="lazy"></div>
+          <!-- Dados textuais e botão do produto. -->
           <div class="info">
+            <!-- Etiqueta da linha. -->
             <span class="etiqueta">Exclusiva</span>
+            <!-- Título do perfume. -->
             <h3>Jardim Secreto</h3>
+            <!-- Descrição apresenta a criação autoral e os tipos de ingredientes. -->
             <p>Criação autoral com flores brancas e madeiras claras.</p>
+            <!-- Notas olfativas específicas desta composição. -->
             <p class="notas">Notas: Tuberosa, íris, vetiver</p>
+            <!-- Link para a página inicial com os dados deste perfume. -->
             <a class="btn" href="index.html?produto=Jardim%20Secreto&linha=exclusiva#pedido">Pedir este produto</a>
+          <!-- Fecha info. -->
           </div>
+        <!-- Fecha o card Jardim Secreto. -->
         </article>
+
+        <!-- Terceiro perfume exclusivo: opção personalizada. -->
         <article class="item" data-cat="exclusiva">
+          <!-- Vitrine com imagem Sob Medida e texto alternativo para acessibilidade. -->
           <div class="vitrine"><img src="img/catalogo/medida.jfif" alt="Frasco do perfume Sob Medida" loading="lazy"></div>
+          <!-- Reúne apresentação, notas e link de pedido. -->
           <div class="info">
+            <!-- Etiqueta visual da linha exclusiva. -->
             <span class="etiqueta">Exclusiva</span>
+            <!-- Nome da opção personalizada. -->
             <h3>Sob Medida</h3>
+            <!-- Explica que o cliente escolhe aspectos da criação. -->
             <p>Monte a sua: você escolhe notas, intensidade e frasco.</p>
+            <!-- Indica que as notas não são pré-definidas nesta opção. -->
             <p class="notas">Notas: Você decide</p>
+            <!-- Envia o produto personalizado para o formulário da página inicial. -->
             <a class="btn" href="index.html?produto=Sob%20Medida&linha=exclusiva#pedido">Pedir este produto</a>
+          <!-- Fecha info. -->
           </div>
+        <!-- Fecha o card Sob Medida. -->
         </article>
+      <!-- Fecha a grade que contém todos os cards. -->
       </div>
+    <!-- Fecha o contêiner central da grade. -->
     </div>
+  <!-- Fecha main. -->
   </main>
 
-  <!--Rodapé do site-->
+  <!-- footer cria a área final de direitos e identificação da marca. -->
   <footer>
+    <!-- wrap centraliza o texto dentro da mesma largura usada pelo restante da página. -->
+    <!-- id=ano é localizado pelo JavaScript, que substitui o elemento pelo ano atual. -->
     <div class="wrap">© <span id="ano"></span> Struxy Botanic · Essências e perfumes. Todos os direitos reservados.</div>
+  <!-- Fecha footer. -->
   </footer>
 
-  <!--Chama o script.js-->
+  <!-- Importa js/script.js, responsável por ano do rodapé, filtros e comportamentos da página. -->
   <script src="js/script.js"></script>
 
+<!-- Fecha o elemento body. -->
 </body>
+<!-- Fecha o documento HTML. -->
 </html>

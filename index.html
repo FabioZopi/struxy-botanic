@@ -1,116 +1,193 @@
+<!-- Declara HTML5, permitindo interpretação moderna das tags pelo navegador. -->
 <!DOCTYPE html>
+<!-- Elemento raiz: lang="pt-BR" indica português do Brasil para tradução e leitores de tela. -->
 <html lang="pt-BR">
 
+<!-- head guarda metadados e recursos que não aparecem diretamente no corpo da página. -->
 <head>
+  <!-- UTF-8 permite acentos, cedilha e outros caracteres usados no texto português. -->
   <meta charset="UTF-8">
+  <!-- viewport faz o conteúdo acompanhar a largura da tela em celulares e tablets. -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
+  <!-- title define o nome exibido na aba do navegador. -->
   <title>Struxy Botanic — Essências e Perfumes</title>
-  
+  <!-- description fornece um resumo usado em buscas e compartilhamentos. -->
   <meta name="description" content="Essências e perfumes: linha tradicional e linha exclusiva, feitos sob medida para você.">
-  
+
+  <!-- Pré-conexão abre antecipadamente a comunicação com o servidor das fontes. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Pré-conexão ao servidor que realmente entrega os arquivos de fonte. -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Importa Cormorant Garamond para títulos e Jost para texto corrido. -->
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-  
+  <!-- Conecta esta página à folha de estilos compartilhada. -->
   <link rel="stylesheet" href="css/style.css">
+  <!-- Define o ícone pequeno exibido na aba e nos favoritos. -->
   <link rel="icon" href="img/favicon.ico">
+<!-- Fecha a área head. -->
 </head>
 
-
+<!-- body contém toda a parte visível da página. -->
 <body>
+  <!-- header representa o cabeçalho superior e seu menu. -->
   <header>
+    <!-- wrap centraliza e limita o conteúdo do cabeçalho. -->
     <div class="wrap">
+      <!-- Logo é um link para o topo da página; a imagem vem antes do nome textual. -->
       <a class="logo" href="#topo"><img src="img/logo.png">Struxy Botanic</a>
+      <!-- nav agrupa os links de navegação principal. -->
       <nav>
+        <!-- hide-m permite ocultar links em celulares; ativo destaca a página atual. -->
+        <!-- aria-current="page" informa a página atual para tecnologias assistivas. -->
         <a class="hide-m ativo" href="index.html" aria-current="page">Início</a>
+        <!-- #linhas usa o id da seção nesta mesma página e faz uma rolagem suave. -->
         <a class="hide-m" href="#linhas">Nossas linhas</a>
+        <!-- #como direciona à seção explicativa do processo. -->
         <a class="hide-m" href="#como">Como funciona</a>
+        <!-- #pedido leva diretamente ao formulário desta página. -->
         <a href="#pedido">Fazer pedido</a>
+        <!-- Abre outra página HTML do projeto. -->
         <a href="catalogo.html">Catálogo</a>
+        <!-- Abre a página institucional da história. -->
         <a href="historia.html">Nossa história</a>
+      <!-- Fecha nav. -->
       </nav>
+    <!-- Fecha wrap do cabeçalho. -->
     </div>
+  <!-- Fecha header. -->
   </header>
 
+  <!-- main contém o conteúdo principal; id="topo" é o destino do link da logo. -->
   <main id="topo">
+    <!-- hero é a primeira grande área de apresentação da página. -->
     <div class="hero">
+      <!-- wrap organiza o texto e a pirâmide em duas colunas no desktop. -->
       <div class="wrap">
+        <!-- div sem classe envolve a coluna textual da apresentação. -->
         <div>
+          <!-- h1 é o título principal da página inicial. -->
           <h1>Um perfume que tem a sua assinatura.</h1>
+          <!-- p apresenta a proposta comercial da marca. -->
           <p>Essências e perfumes da linha tradicional, e criações exclusivas feitas sob medida. Você conta o que imagina, e a gente produz.</p>
+          <!-- btn leva o visitante ao formulário de pedido. -->
           <a class="btn" href="#pedido">Pedir meu perfume</a>
+          <!-- ghost usa o estilo secundário apenas com contorno. -->
           <a class="btn ghost" href="#linhas">Conhecer as linhas</a>
+        <!-- Fecha a coluna textual. -->
         </div>
+        <!-- aside é conteúdo complementar que explica a construção de uma fragrância. -->
+        <!-- aria-label fornece uma descrição clara para tecnologias assistivas. -->
         <aside class="piramide" aria-label="Pirâmide olfativa">
+          <!-- h2 é o título da informação complementar. -->
           <h2>Como um perfume é construído</h2>
+          <!-- nivel e b separadamente estilizam cada camada olfativa. -->
           <div class="nivel"><b>Notas de topo</b><span>A primeira impressão: cítricas, frescas, leves</span></div>
           <div class="nivel"><b>Notas de coração</b><span>O corpo da fragrância: florais, frutadas, especiadas</span></div>
           <div class="nivel"><b>Notas de fundo</b><span>O que fica na pele: amadeiradas, âmbar, baunilha</span></div>
+        <!-- Fecha a pirâmide olfativa. -->
         </aside>
+      <!-- Fecha wrap do hero. -->
       </div>
+    <!-- Fecha hero. -->
     </div>
 
+    <!-- section agrupa o conteúdo semântico das duas linhas; id permite navegação por âncora. -->
     <section class="lines" id="linhas">
+      <!-- wrap mantém o conteúdo centralizado. -->
       <div class="wrap">
+        <!-- title aplica o estilo padrão de título de seção. -->
         <h2 class="title">Duas linhas, um mesmo cuidado</h2>
+        <!-- lead destaca a introdução da seção. -->
         <p class="lead">Escolha a fragrância que já é sucesso ou crie a sua do zero.</p>
+        <!-- cols organiza os dois cartões lado a lado no desktop e em uma coluna no mobile. -->
         <div class="cols">
+          <!-- article representa um card independente da linha tradicional. -->
           <article class="card">
+            <!-- h3 identifica o nome da primeira linha. -->
             <h3>Linha tradicional</h3>
+            <!-- p resume o público e o uso dessa linha. -->
             <p>Fragrâncias consagradas, de aroma familiar e fixação confiável. Ideais para o dia a dia e para presentear.</p>
+            <!-- ul cria uma lista sem ordenação de vantagens. -->
             <ul>
               <li>Perfumes e essências prontos</li>
               <li>Vários tamanhos de frasco</li>
               <li>Entrega rápida</li>
+            <!-- Fecha a lista tradicional. -->
             </ul>
+          <!-- Fecha article da linha tradicional. -->
           </article>
+
+          <!-- card.alt recebe o visual escuro reservado à linha exclusiva. -->
           <article class="card alt">
             <h3>Linha exclusiva</h3>
             <p>Produtos únicos, criados conforme o seu gosto: notas, intensidade e frasco escolhidos por você.</p>
+            <!-- ul lista os diferenciais da linha personalizada. -->
             <ul>
               <li>Composição feita sob medida</li>
               <li>Produção em pequenas quantidades</li>
               <li>Personalização para eventos e lembranças</li>
+            <!-- Fecha a lista exclusiva. -->
             </ul>
+          <!-- Fecha article da linha exclusiva. -->
           </article>
+        <!-- Fecha cols. -->
         </div>
+      <!-- Fecha wrap da seção de linhas. -->
       </div>
+    <!-- Fecha section lines. -->
     </section>
 
+    <!-- section explica o processo em três etapas. -->
     <section id="como">
       <div class="wrap">
         <h2 class="title">Como funciona</h2>
         <p class="lead">Do seu pedido ao frasco na sua mão, em três passos.</p>
+        <!-- ol ordenada gera os números visuais por CSS via counter. -->
         <ol class="steps">
+          <!-- li contém um título em negrito e uma explicação da primeira etapa. -->
           <li><b>Você preenche o formulário</b>Conta o que procura: tipo de produto, aromas e ocasião.</li>
+          <!-- Segunda etapa: confirmação humana do pedido. -->
           <li><b>Entramos em contato</b>Conversamos pelo WhatsApp ou e-mail para alinhar detalhes e valores.</li>
+          <!-- Terceira etapa: produção e entrega. -->
           <li><b>Produzimos para você</b>Sua fragrância é preparada e entregue conforme combinado.</li>
+        <!-- Fecha a lista ordenada. -->
         </ol>
+      <!-- Fecha wrap. -->
       </div>
+    <!-- Fecha a seção Como funciona. -->
     </section>
 
+    <!-- section order contém o formulário escuro e o pedido do cliente. -->
     <section class="order" id="pedido">
       <div class="wrap">
         <h2 class="title">Conte o que você deseja</h2>
         <p class="lead">Quanto mais detalhes, mais próximo do seu gosto fica o resultado. Entraremos em contato para confirmar tudo.</p>
-
+        <!-- form é identificado pelo id f no JavaScript. -->
+        <!-- novalidate desativa a validação visual padrão do navegador; js/script.js valida manualmente. -->
         <form id="f" novalidate>
+          <!-- div normal ocupa metade da grade em telas grandes. -->
           <div>
+            <!-- label usa for igual ao id do campo para conectar nome e entrada. -->
             <label for="nome">Seu nome</label>
+            <!-- required indica obrigatoriedade, embora a validação principal também esteja no JavaScript. -->
             <input type="text" id="nome" aria-describedby="e-nome" autocomplete="name" required>
+            <!-- div err receberá a mensagem gerada pelo script. -->
             <div class="err" id="e-nome"></div>
           </div>
+          <!-- Campo de telefone com teclado numérico em celulares. -->
           <div>
             <label for="tel">WhatsApp</label>
+            <!-- maxlength limita a máscara apresentada; inputmode ajuda a mostrar teclado telefônico. -->
             <input type="tel" id="tel" inputmode="tel" maxlength="15" aria-describedby="e-tel" autocomplete="tel" placeholder="(17) 90000-0000" required>
             <div class="err" id="e-tel"></div>
           </div>
+          <!-- Campo opcional de e-mail. -->
           <div>
             <label for="email">E-mail <span class="opc">(opcional)</span></label>
             <input type="email" id="email" aria-describedby="e-email" autocomplete="email">
             <div class="err" id="e-email"></div>
           </div>
+          <!-- Seletor da linha de interesse. -->
           <div>
             <label for="linha">Qual linha te interessa?</label>
             <select id="linha">
@@ -119,6 +196,7 @@
               <option>Ainda não sei</option>
             </select>
           </div>
+          <!-- Seletor do tipo de produto desejado. -->
           <div>
             <label for="produto">Tipo de produto</label>
             <select id="produto">
@@ -129,14 +207,19 @@
               <option>Outro</option>
             </select>
           </div>
+          <!-- Campo de quantidade e tamanho em formato livre. -->
           <div>
             <label for="qtd">Quantidade e tamanho</label>
             <input type="text" id="qtd" placeholder="Ex.: 2 frascos de 100 ml" aria-describedby="e-qtd">
             <div class="err" id="e-qtd"></div>
           </div>
+          <!-- fieldset agrupa as opções relacionadas de aromas; full ocupa toda a largura. -->
           <fieldset class="full">
             <legend>Aromas que você gosta</legend>
+            <!-- chips é o contêiner flexível dos checkboxes visuais. -->
             <div class="chips">
+              <!-- Cada checkbox envia seu value no JavaScript quando permanece marcado. -->
+              <!-- O CSS esconde o quadrado real e usa o span seguinte como botão visual. -->
               <label><input type="checkbox" name="aroma" value="Floral"><span>Floral</span></label>
               <label><input type="checkbox" name="aroma" value="Cítrico"><span>Cítrico</span></label>
               <label><input type="checkbox" name="aroma" value="Amadeirado"><span>Amadeirado</span></label>
@@ -144,46 +227,67 @@
               <label><input type="checkbox" name="aroma" value="Frutal"><span>Frutal</span></label>
               <label><input type="checkbox" name="aroma" value="Oriental / especiado"><span>Oriental / especiado</span></label>
               <label><input type="checkbox" name="aroma" value="Fresco / aquático"><span>Fresco / aquático</span></label>
+            <!-- Fecha chips. -->
             </div>
-          <div class="err" id="e-aroma"></div>
+            <!-- Mensagem de erro do grupo de aromas. -->
+            <div class="err" id="e-aroma"></div>
+          <!-- Fecha fieldset. -->
           </fieldset>
+          <!-- Intensidade escolhida pelo cliente. -->
           <div>
             <label for="intens">Intensidade</label>
             <select id="intens">
               <option>Suave</option>
+              <!-- selected define Moderada como alternativa inicial. -->
               <option selected>Moderada</option>
               <option>Marcante</option>
             </select>
           </div>
+          <!-- Campo de ocasião em texto livre. -->
           <div>
             <label for="ocasiao">Para qual ocasião?</label>
             <input type="text" id="ocasiao" placeholder="Dia a dia, casamento, presente..." aria-describedby="e-ocasiao">
             <div class="err" id="e-ocasiao"></div>
           </div>
+          <!-- Área de observações ocupa toda a largura da grade. -->
           <div class="full">
             <label for="obs">Conte mais sobre o que você imagina</label>
             <textarea id="obs" aria-describedby="e-obs" placeholder="Algum perfume de referência, aroma que não gosta, alergias, prazo desejado..."></textarea>
             <div class="err" id="e-obs"></div>
           </div>
+          <!-- Área final com botão de envio e orientação ao usuário. -->
           <div class="full">
+            <!-- submit dispara o evento submit observado pelo js/script.js. -->
             <button class="btn" type="submit">Enviar meu pedido</button>
+            <!-- hint explica o comportamento externo do botão. -->
             <p class="hint">Ao enviar, abriremos o WhatsApp com seu pedido já preenchido.</p>
           </div>
+          <!-- ok começa escondido no CSS e o JavaScript o mostra após abrir o WhatsApp. -->
           <div class="ok" id="ok" role="status">Pedido pronto! Confirme o envio na janela do WhatsApp que abriu.</div>
+        <!-- Fecha form. -->
         </form>
+      <!-- Fecha wrap da seção order. -->
       </div>
+    <!-- Fecha section pedido. -->
     </section>
+  <!-- Fecha main. -->
   </main>
 
+  <!-- toast é uma mensagem flutuante de erro ou bloqueio de popup. -->
+  <!-- role=alert permite que leitores de tela anunciem o texto imediatamente. -->
   <div id="toast" role="alert"></div>
 
-  <!--Rodapé do site-->
+  <!-- footer apresenta a identificação e os direitos da marca. -->
   <footer>
+    <!-- span ano será preenchido pelo JavaScript ao carregar o documento. -->
     <div class="wrap">© <span id="ano"></span> Struxy Botanic · Essências e perfumes. Todos os direitos reservados.</div>
+  <!-- Fecha footer. -->
   </footer>
 
-  <!--Chama o script.js-->
+  <!-- Importa o JavaScript compartilhado depois do HTML para todos os elementos já existirem no DOM. -->
   <script src="js/script.js"></script>
 
+<!-- Fecha body. -->
 </body>
+<!-- Fecha o documento HTML. -->
 </html>

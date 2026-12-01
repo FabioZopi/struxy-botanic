@@ -74,3 +74,15 @@ STRUXY BOTANIC/
 ## 📝 Considerações finais
 
 O projeto possibilitou a aplicação prática dos conhecimentos adquiridos durante a graduação, integrando tecnologia, gestão de negócios, trabalho em equipe e desenvolvimento web para atender às necessidades reais de uma empresa.
+
+
+## 📚 Documentação acadêmica
+
+Os documentos abaixo complementam o projeto de extensão, apresentando o planejamento financeiro e os resultados do desenvolvimento.
+
+- [Planilha de custos e proposta comercial](documentacao/Struxy_Botanic_Entrega.xlsm)
+- [Apresentação do projeto — PowerPoint](documentacao/Apresenta%C3%A7%C3%A3o.pptx)
+
+## 🖥️ Código-fonte
+
+O código-fonte disponibilizado neste repositório contém comentários explicativos em HTML, CSS e JavaScript, facilitando a compreensão das funcionalidades e a avaliação acadêmica do projeto.
